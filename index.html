@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlipzzyOfficiaL</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A; /* Warna background gelap yang nyaman di mata */
+            color: #E2E8F0;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .bg-card {
+            background-color: #1E293B; /* Warna card yang sedikit lebih terang */
+        }
+
+        .text-main {
+            color: #E2E8F0;
+        }
+
+        .text-secondary {
+            color: #94A3B8;
+        }
+
+        /* Welcome Screen Styling */
+        .welcome-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #0F172A;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            z-index: 100;
+            transition: opacity 1s ease;
+        }
+
+        .welcome-content {
+            animation: fadeIn 2s forwards;
+        }
+
+        .welcome-text {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #E2E8F0;
+            margin-bottom: 2rem;
+            animation: slideUp 1s ease-in-out;
+        }
+
+        .enter-button {
+            background-color: #4F46E5;
+            color: white;
+            font-weight: 700;
+            padding: 1rem 2.5rem;
+            border-radius: 9999px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: background-color 0.3s, transform 0.3s;
+            animation: pulse 1.5s infinite;
+        }
+
+        .enter-button:hover {
+            background-color: #4338CA;
+            transform: scale(1.05);
+            animation: none;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Welcome Screen Overlay -->
+    <div id="welcome-overlay" class="welcome-overlay">
+        <div class="welcome-content">
+            <h1 class="welcome-text">Welcome To My Website</h1>
+            <button id="enter-button" class="enter-button">
+                Masuk
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden by default) -->
+    <div id="main-content" class="hidden">
+        <!-- Header -->
+        <header class="bg-[#1E293B] shadow-md py-6 px-4 md:px-8">
+            <div class="container mx-auto flex justify-between items-center">
+                <h1 class="text-3xl font-extrabold text-indigo-400">AlipzzyOfficiaL</h1>
+            </div>
+        </header>
+
+        <!-- Main Content Section -->
+        <main class="container mx-auto px-4 py-8">
+            
+            <!-- Hero Section -->
+            <section class="text-center py-16 md:py-24">
+                <h2 class="text-4xl md:text-6xl font-black mb-4 leading-tight">Pilih Produk Layanan Digital <span class="text-indigo-400">AlipzzyOfficiaL</span></h2>
+                <p class="text-xl text-secondary max-w-3xl mx-auto">Kami menyediakan berbagai layanan digital berkualitas tinggi untuk memenuhi kebutuhan Anda. Mulai dari script bot hingga jasa pembuatan website.</p>
+            </section>
+            
+            <!-- Produk Section -->
+            <section id="produk-section" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Produk 1 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Sc Tredict Invictus</h3>
+                    <div class="mb-4">
+                        <p class="font-semibold text-lg text-main">Harga:</p>
+                        <ul class="list-disc list-inside text-secondary pl-4">
+                            <li>Rp70.000 (Free Update 3x)</li>
+                            <li>Rp100.000 (Full Update)</li>
+                            <li>Rp130.000 (Access Reseller)</li>
+                        </ul>
+                    </div>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Crash Ui System, Forclose WhatsApp, Crash iPhone Spam, Crash iPhone Invisible, Target Auto C1, Cocok Untuk Open Murid Bug, Cocok Untuk Open Jasa Bug.
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+                
+                <!-- Produk 2 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Jasa Pembuatan Website</h3>
+                    <p class="font-semibold text-lg mb-2 text-main">Harga: Rp80.000 - Rp2.000.000</p>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Dengan Harga Terjangkau Kualitas Dijamin Aman Dan mempunya desain bagus, Server Kenceng Dan Website Anda Dapat Di Akses Public, Cocok untuk kalian yang ingin berjualan Produk Digital Ataupun Mempromosikan Perusahaan/Pendidikan.
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+                
+                <!-- Produk 3 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Jasa membuat Script Bot WhatsApp</h3>
+                    <p class="font-semibold text-lg mb-2 text-main">Harga: Rp50.000</p>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Kalian ingin mempunyai Script Bot WhatsApp? Yuk sini beli Jasa Membuat script bot WhatsApp kalian bisa Request Bot Seperti Apa Contoh : Bot Create Panel, Bot Create VPS, Bot Multi Deface, Bot Bug, Bot Fun, Bot DdoS Semua akan kami tanggung mulai dari Function dan Apikey🥳, Kalian Bisa Request : Nama Owner, Nama Bot, Nomor Bot, Nomor Owner.
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+                
+                <!-- Produk 4 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Jasa Membuat Script Bot Telegram</h3>
+                    <p class="font-semibold text-lg mb-2 text-main">Harga: Rp70.000</p>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Dengan Harga Terjangkau kalian bisa menikmati sensasinya dengan Kualitas Tinggi, Bisa Request Ingin Bot Seperti apa Contoh : Bot Create Panel, Bot Bug, Bot DdoS.
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+                
+                <!-- Produk 5 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Jasa Membuat Script Osint</h3>
+                    <p class="font-semibold text-lg mb-2 text-main">Harga: Rp700.000 - Rp5.000.000</p>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Dengan harga terjangkau kualitas 100% Keren, Dan kalian Bisa Request Fitur Apa yang kalian inginkan, Contoh : Cek Data, CekNokpol, Cek Kartu Keluarga, CeklokupNumb, Lacak Via Number WhatsApp, CekNik Dll🥳 Kalian Kepikiran Soal Apikey?? Dan Perbulan Bayar Berapa sih?? Untuk Perbulan Kalian Membayar Cuman Rp1.000.000 Aja! loh🤩 Sudah Dengan Vps, Dan Apikey Nya yaah.
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+                
+                <!-- Produk 6 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Jasa Bug Nomor WhatsApp</h3>
+                    <p class="font-semibold text-lg mb-2 text-main">Harga: Rp5.000</p>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Korban Akan Mengalami Delay Maker atau Forclose WhatsApp 🐉.
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+
+                <!-- Produk 7 -->
+                <div class="bg-card rounded-xl shadow-md p-6 border border-slate-700 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-bold mb-2 text-indigo-400">Jasa Unbanned WhatsApp</h3>
+                    <div class="mb-4">
+                        <p class="font-semibold text-lg text-main">Harga:</p>
+                        <ul class="list-disc list-inside text-secondary pl-4">
+                            <li>Rp10.000 Opsi Spam</li>
+                            <li>Rp25.000 Opsi Perma Fresh</li>
+                            <li>Rp60.000 Opsi Perma Hard</li>
+                            <li>Rp90.000 Opsi Perma Hard Batu</li>
+                        </ul>
+                    </div>
+                    <p class="text-secondary leading-relaxed mb-4">
+                        <span class="font-semibold text-main">Deskripsi:</span>
+                        Proses Paling lama Seminggu, Melewati 7 Hari?? Reffund 🥳
+                    </p>
+                    <a href="#kontak" class="block text-center bg-indigo-600 text-white font-bold py-3 px-6 rounded-full transition-colors duration-300 hover:bg-indigo-700">Pesan Sekarang</a>
+                </div>
+            </section>
+
+            <!-- Kontak Section -->
+            <section id="kontak" class="bg-card py-12 md:py-16 mt-12 rounded-xl shadow-lg">
+                <div class="max-w-xl mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-6 text-white">Kirim Pesan</h2>
+                    <p class="text-center text-secondary mb-8">Silakan isi formulir di bawah ini. Tombol kirim akan membuka aplikasi email Anda.</p>
+                    
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="nama" class="block text-sm font-medium text-main">Isi Nama Kalian:</label>
+                            <input type="text" id="nama" name="nama" class="mt-1 block w-full px-4 py-2 border border-slate-700 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 bg-[#0F172A] text-white" required>
+                        </div>
+                        <div>
+                            <label for="pesan" class="block text-sm font-medium text-main">Isi Pesan Apa yang kalian ingin sampaikan:</label>
+                            <textarea id="pesan" name="pesan" rows="5" class="mt-1 block w-full px-4 py-2 border border-slate-700 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 bg-[#0F172A] text-white" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-all duration-300 hover:bg-indigo-700">
+                                Kirim
+                            </button>
+                        </div>
+                    </form>
+                    <div id="message-box" class="hidden mt-4 p-4 rounded-lg text-sm text-center"></div>
+                </div>
+            </section>
+
+        </main>
+        
+        <!-- Footer -->
+        <footer class="bg-[#1E293B] shadow-md mt-12 py-6 text-center">
+            <p class="text-secondary">&copy; 2024 AlipzzyOfficiaL. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Logika untuk menampilkan konten utama setelah klik tombol
+        document.addEventListener('DOMContentLoaded', () => {
+            const enterButton = document.getElementById('enter-button');
+            const welcomeOverlay = document.getElementById('welcome-overlay');
+            const mainContent = document.getElementById('main-content');
+
+            enterButton.addEventListener('click', () => {
+                welcomeOverlay.style.opacity = '0';
+                setTimeout(() => {
+                    welcomeOverlay.classList.add('hidden');
+                    mainContent.classList.remove('hidden');
+                }, 1000); // Waktu yang sama dengan durasi transisi opacity
+            });
+        });
+
+        // Smooth scrolling untuk link
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetElement = document.querySelector(this.getAttribute('href'));
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form Submission Handler untuk membuka email
+        const contactForm = document.getElementById('contact-form');
+        const messageBox = document.getElementById('message-box');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const nama = document.getElementById('nama').value;
+                const pesan = document.getElementById('pesan').value;
+                const emailTujuan = 'alipzzy3@gmail.com';
+                const subjekEmail = encodeURIComponent('Pesan dari Website Portofolio AlipzzyOfficiaL');
+                const isiPesan = encodeURIComponent(`Halo, saya ${nama}.\n\nBerikut pesan dari saya:\n${pesan}`);
+                
+                const mailtoLink = `mailto:${emailTujuan}?subject=${subjekEmail}&body=${isiPesan}`;
+
+                // Menampilkan pesan informasi sebelum membuka email client
+                messageBox.classList.remove('hidden');
+                messageBox.classList.add('bg-blue-100', 'text-blue-800');
+                messageBox.textContent = 'Membuka aplikasi email Anda. Pastikan untuk mengirim pesan dari sana!';
+
+                // Buka aplikasi email default
+                window.location.href = mailtoLink;
+            });
+        }
+    </script>
+</body>
+                              </html>
